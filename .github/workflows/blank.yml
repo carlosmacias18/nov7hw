@@ -1,0 +1,7 @@
+hours = float(input("40"))
+rate = float(input("10"))
+
+gross_pay = hours * rate
+
+print("Gross pay: $" + str(gross_pay))
+
